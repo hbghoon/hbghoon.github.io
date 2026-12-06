@@ -1,0 +1,7 @@
+baseURL: "https://hbghoon.github.io/"
+title: "my research log"
+theme: "PaperMod"
+params:
+  ShowToc: true
+  TocOpen: true
+  math: true
